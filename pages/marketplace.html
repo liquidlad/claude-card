@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace | Claude Card</title>
+    <meta name="description" content="Redeem your CLDE tokens for exclusive rewards, gift cards, merchandise, and more in the Claude Marketplace.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%236366f1'><rect x='2' y='6' width='20' height='12' rx='2' fill='%236366f1'/><rect x='6' y='9' width='4' height='6' rx='0.5' fill='%23818cf8'/><path d='M6 11h-4M6 13h-4M10 9v-3M10 18v-3M14 12h8M14 10h8M14 14h8' stroke='%23c7d2fe' stroke-width='1'/></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="../index.html" class="logo">
+                <svg class="logo-icon" width="28" height="28" viewBox="0 0 24 24" fill="none">
+    <rect x="2" y="6" width="20" height="12" rx="2" fill="url(#chip-grad)"/>
+    <rect x="6" y="9" width="4" height="6" rx="0.5" fill="rgba(255,255,255,0.3)"/>
+    <path d="M6 11H2M6 13H2M10 9V6M10 18V15M14 12H22M14 10H22M14 14H22" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+    <defs><linearGradient id="chip-grad" x1="2" y1="6" x2="22" y2="18"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+</svg>
+                <span class="logo-text">Claude Card</span>
+            </a>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="../index.html" class="nav-link">Credit Card</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link" style="color: var(--color-primary);">Claude Tokens</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Company</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Resources</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#" class="btn btn-ghost">Sign in</a>
+                <a href="#" class="btn btn-primary">Get started</a>
+            </div>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <span class="section-tag">Marketplace</span>
+                <h1 class="hero-title">
+                    Spend your tokens on<br>
+                    <span class="gradient-text">what matters to you</span>
+                </h1>
+                <p class="hero-description">
+                    From AI credits to gift cards, merchandise to experiences—redeem your
+                    CLDE tokens for rewards you actually want.
+                </p>
+                <div class="hero-cta">
+                    <a href="#categories" class="btn btn-primary btn-lg">Browse marketplace</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Categories</span>
+                <h2 class="section-title">Explore rewards</h2>
+            </div>
+
+            <div class="category-grid">
+                <a href="#ai-services" class="category-card featured">
+                    <div class="category-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3>AI Services</h3>
+                    <p>Claude API, ChatGPT Plus, Midjourney, and more</p>
+                    <span class="category-count">24 rewards</span>
+                </a>
+
+                <a href="#gift-cards" class="category-card">
+                    <div class="category-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="3" y="8" width="18" height="12" rx="2"/>
+                            <path d="M12 8v12"/>
+                            <path d="M19 12H5"/>
+                            <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 4.8 0 0 1 12 8a4.8 4.8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/>
+                        </svg>
+                    </div>
+                    <h3>Gift Cards</h3>
+                    <p>Amazon, Apple, Uber, DoorDash, and hundreds more</p>
+                    <span class="category-count">200+ rewards</span>
+                </a>
+
+                <a href="#merchandise" class="category-card">
+                    <div class="category-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                            <line x1="3" y1="6" x2="21" y2="6"/>
+                            <path d="M16 10a4 4 0 0 1-8 0"/>
+                        </svg>
+                    </div>
+                    <h3>Merchandise</h3>
+                    <p>Exclusive Claude gear, tech accessories, and more</p>
+                    <span class="category-count">45 items</span>
+                </a>
+
+                <a href="#experiences" class="category-card">
+                    <div class="category-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                        </svg>
+                    </div>
+                    <h3>Experiences</h3>
+                    <p>Conferences, workshops, and exclusive events</p>
+                    <span class="category-count">12 experiences</span>
+                </a>
+
+                <a href="#crypto" class="category-card">
+                    <div class="category-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+                            <line x1="12" y1="17" x2="12.01" y2="17"/>
+                        </svg>
+                    </div>
+                    <h3>Crypto Swap</h3>
+                    <p>Convert CLDE to BTC, ETH, USDC, and more</p>
+                    <span class="category-count">15 tokens</span>
+                </a>
+
+                <a href="#cashback" class="category-card">
+                    <div class="category-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/>
+                            <line x1="1" y1="10" x2="23" y2="10"/>
+                        </svg>
+                    </div>
+                    <h3>Statement Credit</h3>
+                    <p>Apply tokens directly to your card balance</p>
+                    <span class="category-count">Instant</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured AI Services -->
+    <section class="featured-products" id="ai-services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Featured</span>
+                <h2 class="section-title">AI Services</h2>
+                <p class="section-description">Redeem tokens for credits on the world's leading AI platforms.</p>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image ai-gradient">
+                        <span class="product-logo">Claude</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Claude API Credits</h4>
+                        <p>Access Claude's advanced AI capabilities</p>
+                        <div class="product-price">
+                            <span class="price-tokens">100 CLDE</span>
+                            <span class="price-value">= $25 credit</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Redeem</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image ai-gradient-alt">
+                        <span class="product-logo">GPT</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>ChatGPT Plus</h4>
+                        <p>1 month of ChatGPT Plus subscription</p>
+                        <div class="product-price">
+                            <span class="price-tokens">80 CLDE</span>
+                            <span class="price-value">= $20 value</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Redeem</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image ai-gradient-purple">
+                        <span class="product-logo">MJ</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>Midjourney</h4>
+                        <p>Standard plan monthly subscription</p>
+                        <div class="product-price">
+                            <span class="price-tokens">120 CLDE</span>
+                            <span class="price-value">= $30 value</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Redeem</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image ai-gradient-green">
+                        <span class="product-logo">11</span>
+                    </div>
+                    <div class="product-info">
+                        <h4>ElevenLabs</h4>
+                        <p>Voice AI credits for text-to-speech</p>
+                        <div class="product-price">
+                            <span class="price-tokens">60 CLDE</span>
+                            <span class="price-value">= $15 credit</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Redeem</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-cta">
+                <a href="#" class="btn btn-outline">View all AI services →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gift Cards -->
+    <section class="featured-products alt-bg" id="gift-cards">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Popular</span>
+                <h2 class="section-title">Gift Cards</h2>
+                <p class="section-description">Redeem for gift cards from your favorite brands.</p>
+            </div>
+
+            <div class="gift-cards-grid">
+                <div class="gift-card-item">
+                    <div class="gift-card-logo amazon">Amazon</div>
+                    <span class="gift-card-rate">From 40 CLDE</span>
+                </div>
+                <div class="gift-card-item">
+                    <div class="gift-card-logo apple">Apple</div>
+                    <span class="gift-card-rate">From 40 CLDE</span>
+                </div>
+                <div class="gift-card-item">
+                    <div class="gift-card-logo uber">Uber</div>
+                    <span class="gift-card-rate">From 20 CLDE</span>
+                </div>
+                <div class="gift-card-item">
+                    <div class="gift-card-logo doordash">DoorDash</div>
+                    <span class="gift-card-rate">From 20 CLDE</span>
+                </div>
+                <div class="gift-card-item">
+                    <div class="gift-card-logo spotify">Spotify</div>
+                    <span class="gift-card-rate">From 40 CLDE</span>
+                </div>
+                <div class="gift-card-item">
+                    <div class="gift-card-logo netflix">Netflix</div>
+                    <span class="gift-card-rate">From 60 CLDE</span>
+                </div>
+                <div class="gift-card-item">
+                    <div class="gift-card-logo starbucks">Starbucks</div>
+                    <span class="gift-card-rate">From 20 CLDE</span>
+                </div>
+                <div class="gift-card-item">
+                    <div class="gift-card-logo target">Target</div>
+                    <span class="gift-card-rate">From 40 CLDE</span>
+                </div>
+            </div>
+
+            <div class="section-cta">
+                <a href="#" class="btn btn-outline">View all gift cards →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exclusive Merch -->
+    <section class="featured-products" id="merchandise">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Exclusive</span>
+                <h2 class="section-title">Claude Merchandise</h2>
+                <p class="section-description">Limited edition gear only available to Claude cardholders.</p>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image merch-bg">
+                        <svg class="merch-preview" width="48" height="48" viewBox="0 0 24 24" fill="none">
+                        <rect x="2" y="6" width="20" height="12" rx="2" fill="url(#merch-chip-grad)"/>
+                        <rect x="6" y="9" width="4" height="6" rx="0.5" fill="rgba(255,255,255,0.3)"/>
+                        <path d="M6 11H2M6 13H2M10 9V6M10 18V15M14 12H22M14 10H22M14 14H22" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                        <defs><linearGradient id="merch-chip-grad" x1="2" y1="6" x2="22" y2="18"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+                    </svg>
+                    </div>
+                    <div class="product-info">
+                        <h4>Claude Hoodie</h4>
+                        <p>Premium cotton, embroidered logo</p>
+                        <div class="product-price">
+                            <span class="price-tokens">320 CLDE</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Redeem</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image merch-bg">
+                        <svg class="merch-preview" width="48" height="48" viewBox="0 0 24 24" fill="none">
+                        <rect x="2" y="6" width="20" height="12" rx="2" fill="url(#merch-chip-grad)"/>
+                        <rect x="6" y="9" width="4" height="6" rx="0.5" fill="rgba(255,255,255,0.3)"/>
+                        <path d="M6 11H2M6 13H2M10 9V6M10 18V15M14 12H22M14 10H22M14 14H22" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                        <defs><linearGradient id="merch-chip-grad" x1="2" y1="6" x2="22" y2="18"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+                    </svg>
+                    </div>
+                    <div class="product-info">
+                        <h4>Metal Card Display</h4>
+                        <p>Showcase your Claude Card in style</p>
+                        <div class="product-price">
+                            <span class="price-tokens">200 CLDE</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Redeem</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image merch-bg">
+                        <svg class="merch-preview" width="48" height="48" viewBox="0 0 24 24" fill="none">
+                        <rect x="2" y="6" width="20" height="12" rx="2" fill="url(#merch-chip-grad)"/>
+                        <rect x="6" y="9" width="4" height="6" rx="0.5" fill="rgba(255,255,255,0.3)"/>
+                        <path d="M6 11H2M6 13H2M10 9V6M10 18V15M14 12H22M14 10H22M14 14H22" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                        <defs><linearGradient id="merch-chip-grad" x1="2" y1="6" x2="22" y2="18"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+                    </svg>
+                    </div>
+                    <div class="product-info">
+                        <h4>Intelligence Tee</h4>
+                        <p>"Earn Intelligence" limited edition</p>
+                        <div class="product-price">
+                            <span class="price-tokens">120 CLDE</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Redeem</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image merch-bg">
+                        <svg class="merch-preview" width="48" height="48" viewBox="0 0 24 24" fill="none">
+                        <rect x="2" y="6" width="20" height="12" rx="2" fill="url(#merch-chip-grad)"/>
+                        <rect x="6" y="9" width="4" height="6" rx="0.5" fill="rgba(255,255,255,0.3)"/>
+                        <path d="M6 11H2M6 13H2M10 9V6M10 18V15M14 12H22M14 10H22M14 14H22" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                        <defs><linearGradient id="merch-chip-grad" x1="2" y1="6" x2="22" y2="18"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+                    </svg>
+                    </div>
+                    <div class="product-info">
+                        <h4>Tech Backpack</h4>
+                        <p>Minimalist design, laptop sleeve</p>
+                        <div class="product-price">
+                            <span class="price-tokens">480 CLDE</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Redeem</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Start earning rewards today</h2>
+                <p>Get the Claude Card and unlock the marketplace with every purchase.</p>
+                <div class="cta-buttons">
+                    <a href="../index.html" class="btn btn-primary btn-lg">Apply for card</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo">
+                        <svg class="logo-icon" width="28" height="28" viewBox="0 0 24 24" fill="none">
+    <rect x="2" y="6" width="20" height="12" rx="2" fill="url(#chip-grad)"/>
+    <rect x="6" y="9" width="4" height="6" rx="0.5" fill="rgba(255,255,255,0.3)"/>
+    <path d="M6 11H2M6 13H2M10 9V6M10 18V15M14 12H22M14 10H22M14 14H22" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+    <defs><linearGradient id="chip-grad" x1="2" y1="6" x2="22" y2="18"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+</svg>
+                        <span class="logo-text">Claude Card</span>
+                    </a>
+                    <p class="footer-tagline">The future of rewards is intelligent.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Products</h4>
+                        <ul>
+                            <li><a href="../index.html">Claude Card</a></li>
+                            <li><a href="token.html">Claude Token</a></li>
+                            <li><a href="staking.html">Staking</a></li>
+                            <li><a href="api-credits.html">API Credits</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="careers.html">Careers</a></li>
+                            <li><a href="press.html">Press</a></li>
+                            <li><a href="security.html">Security</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Claude Technologies Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

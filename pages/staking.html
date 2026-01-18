@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staking | Claude Card</title>
+    <meta name="description" content="Stake your CLDE tokens and earn up to 8% APY. Flexible and locked staking options available.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%236366f1'><rect x='2' y='6' width='20' height='12' rx='2' fill='%236366f1'/><rect x='6' y='9' width='4' height='6' rx='0.5' fill='%23818cf8'/><path d='M6 11h-4M6 13h-4M10 9v-3M10 18v-3M14 12h8M14 10h8M14 14h8' stroke='%23c7d2fe' stroke-width='1'/></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="../index.html" class="logo">
+                <svg class="logo-icon" width="28" height="28" viewBox="0 0 24 24" fill="none">
+    <rect x="2" y="6" width="20" height="12" rx="2" fill="url(#chip-grad)"/>
+    <rect x="6" y="9" width="4" height="6" rx="0.5" fill="rgba(255,255,255,0.3)"/>
+    <path d="M6 11H2M6 13H2M10 9V6M10 18V15M14 12H22M14 10H22M14 14H22" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+    <defs><linearGradient id="chip-grad" x1="2" y1="6" x2="22" y2="18"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+</svg>
+                <span class="logo-text">Claude Card</span>
+            </a>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link">Credit Card</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link" style="color: var(--color-primary);">Claude Tokens</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link">Company</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Resources</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#" class="btn btn-ghost">Sign in</a>
+                <a href="#" class="btn btn-primary">Get started</a>
+            </div>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <span class="section-tag">Staking</span>
+                <h1 class="hero-title">
+                    Make your tokens<br>
+                    <span class="gradient-text">work for you</span>
+                </h1>
+                <p class="hero-description">
+                    Stake your CLDE tokens and earn passive rewards. Choose flexible staking
+                    or lock for higher yields up to 8% APY.
+                </p>
+                <div class="hero-cta">
+                    <a href="#" class="btn btn-primary btn-lg">Start staking</a>
+                    <a href="#calculator" class="btn btn-outline btn-lg">Calculate rewards</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats-bar">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-value">3%</span>
+                    <span class="stat-label">Flexible APY</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">6%</span>
+                    <span class="stat-label">6-Month Lock APY</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">8%</span>
+                    <span class="stat-label">12-Month Lock APY</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">Daily</span>
+                    <span class="stat-label">Reward Accrual</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Staking Options -->
+    <section class="staking-options">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Options</span>
+                <h2 class="section-title">Choose your staking strategy</h2>
+                <p class="section-description">
+                    From flexible to long-term, find the staking option that fits your goals.
+                </p>
+            </div>
+
+            <div class="options-grid">
+                <div class="option-card">
+                    <div class="option-badge">Flexible</div>
+                    <h3>Flexible Staking</h3>
+                    <div class="option-apy">
+                        <span class="apy-value">3%</span>
+                        <span class="apy-label">APY</span>
+                    </div>
+                    <ul class="option-features">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Withdraw anytime
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            No minimum lock period
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Daily reward accrual
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            No minimum stake
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-full">Stake flexible</a>
+                </div>
+
+                <div class="option-card featured">
+                    <div class="option-badge">Most Popular</div>
+                    <h3>6-Month Lock</h3>
+                    <div class="option-apy">
+                        <span class="apy-value">6%</span>
+                        <span class="apy-label">APY</span>
+                    </div>
+                    <ul class="option-features">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            6-month commitment
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            2x flexible rewards
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Auto-compound option
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Early unstake with 10% penalty
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-full">Stake 6 months</a>
+                </div>
+
+                <div class="option-card">
+                    <div class="option-badge">Maximum Yield</div>
+                    <h3>12-Month Lock</h3>
+                    <div class="option-apy">
+                        <span class="apy-value">8%</span>
+                        <span class="apy-label">APY</span>
+                    </div>
+                    <ul class="option-features">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            12-month commitment
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Highest reward rate
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Governance voting rights
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Priority access to new features
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-full">Stake 12 months</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator -->
+    <section class="calculator" id="calculator">
+        <div class="container">
+            <div class="calculator-card">
+                <div class="calculator-content">
+                    <h2>Staking Calculator</h2>
+                    <p>See how much you could earn by staking your CLDE tokens.</p>
+
+                    <div class="calc-form">
+                        <div class="calc-field">
+                            <label>Amount to stake</label>
+                            <div class="input-group">
+                                <input type="number" id="stake-amount" value="1000" min="0">
+                                <span class="input-suffix">CLDE</span>
+                            </div>
+                        </div>
+
+                        <div class="calc-field">
+                            <label>Lock period</label>
+                            <div class="period-options">
+                                <button class="period-btn" data-apy="3">Flexible</button>
+                                <button class="period-btn active" data-apy="6">6 Months</button>
+                                <button class="period-btn" data-apy="8">12 Months</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calculator-results">
+                    <div class="result-item">
+                        <span class="result-label">Monthly Earnings</span>
+                        <span class="result-value" id="monthly-earnings">5 CLDE</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="result-label">Yearly Earnings</span>
+                        <span class="result-value" id="yearly-earnings">60 CLDE</span>
+                    </div>
+                    <div class="result-item highlight">
+                        <span class="result-label">Total After 1 Year</span>
+                        <span class="result-value" id="total-value">1,060 CLDE</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Process</span>
+                <h2 class="section-title">How staking works</h2>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Connect your wallet</h3>
+                    <p>Link your Claude Card wallet or any compatible Web3 wallet to get started.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Choose your plan</h3>
+                    <p>Select flexible staking or lock your tokens for higher yields.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Stake your tokens</h3>
+                    <p>Confirm the transaction and your tokens start earning immediately.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Earn rewards</h3>
+                    <p>Watch your balance grow. Claim or auto-compound your rewards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">Common questions</h2>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h4>What is the minimum stake amount?</h4>
+                    <p>There's no minimum for flexible staking. For locked staking, the minimum is 100 CLDE.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>When do I receive my rewards?</h4>
+                    <p>Rewards accrue daily and can be claimed at any time, or set to auto-compound.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Can I unstake early from a locked position?</h4>
+                    <p>Yes, but a 10% penalty applies to early withdrawals from locked positions.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Are staking rewards taxable?</h4>
+                    <p>Tax treatment varies by jurisdiction. Consult a tax professional for guidance.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Is my staked CLDE secure?</h4>
+                    <p>Yes. Staked tokens are secured by audited smart contracts with multi-sig protection.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Can I stake tokens earned from my card?</h4>
+                    <p>Absolutely. Card rewards can be automatically staked with our auto-stake feature.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to start earning?</h2>
+                <p>Stake your CLDE tokens today and watch your balance grow.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary btn-lg">Start staking</a>
+                    <a href="token.html" class="btn btn-ghost btn-lg">Learn about CLDE</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo">
+                        <svg class="logo-icon" width="28" height="28" viewBox="0 0 24 24" fill="none">
+    <rect x="2" y="6" width="20" height="12" rx="2" fill="url(#chip-grad)"/>
+    <rect x="6" y="9" width="4" height="6" rx="0.5" fill="rgba(255,255,255,0.3)"/>
+    <path d="M6 11H2M6 13H2M10 9V6M10 18V15M14 12H22M14 10H22M14 14H22" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+    <defs><linearGradient id="chip-grad" x1="2" y1="6" x2="22" y2="18"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+</svg>
+                        <span class="logo-text">Claude Card</span>
+                    </a>
+                    <p class="footer-tagline">The future of rewards is intelligent.</p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Products</h4>
+                        <ul>
+                            <li><a href="../index.html">Claude Card</a></li>
+                            <li><a href="token.html">Claude Token</a></li>
+                            <li><a href="staking.html">Staking</a></li>
+                            <li><a href="api-credits.html">API Credits</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="careers.html">Careers</a></li>
+                            <li><a href="press.html">Press</a></li>
+                            <li><a href="security.html">Security</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Claude Technologies Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
